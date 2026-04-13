@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 这是一个登录界面 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/button_return"
+            android:layout_marginBottom="16dp"
+            android:text="返 回"
+            style="@style/ButtonSize"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"></LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <TextView
+
+            android:layout_width="67dp"
+            android:layout_height="wrap_content"
+            android:text="运   保"
+            android:textSize="20sp" />
+
+        <EditText
+            android:id="@+id/user1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="8dp"
+            android:hint=""
+            android:editable="false"
+            android:padding="12dp"/>
+    </LinearLayout>
+
+    <!--android:drawableLeft="@drawable/ic_person_outline"-->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="68dp"
+            android:layout_height="wrap_content"
+            android:text="交接人"
+            android:textSize="20sp"
+            android:textColor="@color/colorBlack"/>
+
+        <EditText
+            android:id="@+id/user2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="8dp"
+            android:editable="false"
+            android:hint=""
+            android:padding="12dp"
+            android:textColor="@color/colorBlack"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="114dp"
+        android:orientation="horizontal">
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/login_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="下一步"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">库存盘点</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="dialog_positive">确定</string>
+    <string name="dialog_negative">取消</string>
+    <string name="recordLoad">/storage/emulated/0/scanner/ScanRecord.json</string>
+    <string name="inLoad">/storage/emulated/0/scanner/</string>
+    <string name="workShopLoad">/storage/emulated/0/scanner/workShop.json</string>
+    <string name="sqlite">/storage/emulated/0/scanner/data2.db</string>\
+
+
+
+
+    <!--用法：getResources().getString(R.string.recordLoad)-->
+
+</resources>

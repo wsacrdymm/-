@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="panKu">
+        <item>全部</item>
+        <item>已盘点</item>
+        <item>盘亏</item>
+        <item>盘盈</item>
+        <!-- 更多选项 -->
+    </string-array>
+</resources>

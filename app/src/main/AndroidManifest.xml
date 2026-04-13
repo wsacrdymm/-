@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">  <!--就是java的包名-->
+    <!--    权限授予，当程序运行时会向系统申请如下权限-->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <!-- 如果您的targetSdkVersion是28或更高，还需要添加下面的权限 -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <!-- 网络权限 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!--  获取扫码枪MEID -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+
+
+
+    <!-- ====================== 【新增】百度人脸识别 核心相机权限 ====================== -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- ====================== 【新增】相机硬件声明（SDK必需） ====================== -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="true" />
+
+    <!-- 如果需要访问所有文件 -->
+
+    <!-- 10+ 还要定位权限才能读接口    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>-->
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/tubiao680"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/tubiao680"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:requestLegacyExternalStorage="true"
+        tools:replace="android:allowBackup">
+
+        <activity android:name="com.seuic.scannerGun.MenuActivoty"
+            android:exported = "true">  <!--活动标签，活动的声明-->
+            <intent-filter><!--应用入口，下边的两个标签是固定格式-->
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.seuic.scannerGun.login.Login2Activity"
+            android:exported="false"
+            tools:ignore="Instantiatable">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.login.Login1Activity"
+            android:exported="false"
+            tools:ignore="Instantiatable">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.ChuRuKu.ChuRuKuListActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.ChuRuKu.ChuRuKuActivity"
+            android:exported="false"
+            tools:ignore="Instantiatable">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.ChuRuKu.RecordListActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.ChuRuKu.RecordActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.PanKu.PanKuListActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.PanKu.PanKuActivity"
+            android:exported="false"
+            tools:ignore="Instantiatable">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.PanKu.PanRecordListActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.PanKu.PanRecordActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.banChengPin.BanChengPinRuKuActivity"
+            android:exported="false"
+            tools:ignore="Instantiatable">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.banChengPin.BanChengPinRuKuListActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.banChengPin.BanRecordActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.banChengPin.BanRecordListActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.feipinDestroy.FeiPinDestroyActivity2"
+            android:exported="false"
+            tools:ignore="Instantiatable">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.feipinDestroy.DestroyRecordActivity"
+            android:exported="false">
+        </activity>
+        <activity android:name="com.seuic.scannerGun.feipinDestroy.DestroyRecordListActivity"
+            android:exported="false">
+        </activity>
+
+        <!-- ====================== 【新增】百度离线人脸识别 采集页面 ====================== -->
+        <activity android:name="com.baidu.idl.face.platform.FaceDetectActivity" />
+        <!-- 人脸登录页面 -->
+        <activity
+            android:name=".login.FaceLoginActivity"
+            android:exported="false" />
+<!--        <service android:name="com.seuic.tools.ScannerService"-->
+<!--            android:exported="false">-->
+<!--            <intent-filter android:priority="1000">-->
+<!--            <action android:name="com.seuic.as_scannerapitest.ScannerService" />-->
+<!--        </intent-filter>-->
+<!--        </service>-->
+    </application>
+
+</manifest>

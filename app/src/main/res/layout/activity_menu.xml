@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/colorWrite">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3">
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton style="@style/IconImage" android:id="@+id/button_ruKu" android:src="@drawable/ruku" />
+                <TextView style="@style/IconText" android:text="入库" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton android:id="@+id/button_chuKu" style="@style/IconImage" android:src="@drawable/chuku" />
+                <TextView android:text="出库" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton android:id="@+id/button_banChengPinChuKu" style="@style/IconImage" android:src="@drawable/ruku" />
+                <TextView android:text="半成品入库" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton android:src="@drawable/panku" android:id="@+id/button_panKu" style="@style/IconImage"/>
+                <TextView android:text="盘库" style="@style/IconText"/>
+            </LinearLayout>\
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton android:src="@drawable/chuku" android:id="@+id/button_destroy" style="@style/IconImage"/>
+                <TextView android:text="废品销毁" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton android:src="@drawable/scanrecord" android:id="@+id/button_record" style="@style/IconImage"/>
+                <TextView android:text="记录查询" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton android:src="@drawable/scanrecord" android:id="@+id/button_banrecord" style="@style/IconImage"/>
+                <TextView android:text="半成品记录" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton android:src="@drawable/scanrecord" android:id="@+id/button_panrecord" style="@style/IconImage"/>
+                <TextView android:text="盘库记录" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon">
+                <ImageButton android:src="@drawable/scanrecord" android:id="@+id/button_destroyrecord" style="@style/IconImage"/>
+                <TextView android:text="销毁记录" style="@style/IconText"/>
+            </LinearLayout>
+            <LinearLayout style="@style/Icon" android:id="@+id/linear_login">
+                <ImageButton android:src="@drawable/login" android:id="@+id/button_login" style="@style/IconImage"/>
+                <TextView android:text="登录" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon" android:id="@+id/linear_logOut">
+                <ImageButton android:src="@drawable/return1" android:id="@+id/button_logOut" style="@style/IconImage"/>
+                <TextView android:text="退出登录" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon" android:id="@+id/linear_test">
+                <ImageButton android:src="@drawable/remake" android:id="@+id/button_test" style="@style/IconImage"/>
+                <TextView android:text="测试用例" style="@style/IconText"/>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Icon" android:id="@+id/linear_test_sql">
+                <ImageButton android:src="@drawable/remake" android:id="@+id/button_test_sql" style="@style/IconImage"/>
+                <TextView android:text="测试" style="@style/IconText"/>
+            </LinearLayout>
+
+
+
+        </GridLayout>
+
+    </ScrollView>
+
+</LinearLayout>
